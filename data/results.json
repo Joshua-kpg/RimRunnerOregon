@@ -9634,11 +9634,14 @@
    "awayScore": 58,
    "date": "2026-12-19",
    "forfeit": false,
+   "gameId": "or26-x165",
+   "gameType": "non-conference",
    "homeMp": "d55de0af-5b88-4803-85c5-1aa3aa34adb4",
    "homeScore": 55,
-   "neutral": null,
+   "neutral": false,
    "source": "scores-page",
-   "state": "pending",
+   "state": "applied",
+   "verified": true,
    "winner": "away"
   },
   "d85e3dc4-36b7-4b46-a2d8-a99e153faa4b": {
