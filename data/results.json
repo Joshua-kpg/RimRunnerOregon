@@ -1110,6 +1110,21 @@
    "verified": true,
    "winner": "home"
   },
+  "13740f0d-583f-4469-b0fe-2267db9e23b5": {
+   "awayMp": "df79af78-f2c3-4cd7-a4e7-a6e9a43adb58",
+   "awayScore": 47,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "gameId": "or26-x222",
+   "gameType": "non-conference",
+   "homeMp": "ddceedb2-1cb6-4f57-8d9e-f7a9c5d8900d",
+   "homeScore": 64,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "home"
+  },
   "13796276-a901-4a59-925a-90b849b00dab": {
    "awayMp": "bec73bde-07f6-438b-89a6-10a898fc3fed",
    "awayScore": 70,
