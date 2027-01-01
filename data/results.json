@@ -2050,6 +2050,21 @@
    "verified": true,
    "winner": "home"
   },
+  "1b22b3a0-baed-4f67-a368-fb008f9a0416": {
+   "awayMp": "4cabf5eb-a641-4e8e-a215-7fa5d7f37811",
+   "awayScore": 75,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "or26-x261",
+   "gameType": "non-conference",
+   "homeMp": "6880e4ef-35dd-400e-88d8-ea8c584f52a9",
+   "homeScore": 53,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "1b46b113-0511-4ded-b793-bf7e1532c295": {
    "awayMp": "2436f3d5-d20e-4042-888d-e0c750b75a55",
    "awayScore": 48,
@@ -2940,6 +2955,21 @@
    "state": "applied",
    "verified": true,
    "winner": "home"
+  },
+  "295805d0-2115-4fa7-9656-b8bb4ed3fb2a": {
+   "awayMp": "df97aee9-1e65-4f68-a429-ae55904cc3fc",
+   "awayScore": 50,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "or26-x262",
+   "gameType": "non-conference",
+   "homeMp": "a2c27d65-9f52-44bf-8b62-4d0d1aca1d4c",
+   "homeScore": 47,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "2958ba28-f2aa-4202-ba11-4999779f0116": {
    "awayMp": "c686e169-617c-4d23-aff4-9046b7a67659",
@@ -7828,6 +7858,21 @@
    "state": "applied",
    "winner": "away"
   },
+  "7679c268-a47d-4bde-9074-5a96374b20bc": {
+   "awayMp": "2e9e9468-1ab3-4ed5-b845-919335241373",
+   "awayScore": 55,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "or26-x263",
+   "gameType": "non-conference",
+   "homeMp": "6f869ab0-53b9-4159-b608-f4ab6fc61c6c",
+   "homeScore": 47,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
+  },
   "768e99e0-8614-4d0c-9352-6e9e79719e24": {
    "awayMp": "22b60f74-5346-4814-9f84-2622220b3840",
    "awayScore": 84,
@@ -8884,6 +8929,21 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "home"
+  },
+  "86db42be-f1eb-4b69-ab94-75de38273ddc": {
+   "awayMp": "ad61a6e1-a3c7-4b3f-a469-20c7e3862be8",
+   "awayScore": 50,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "or26-x264",
+   "gameType": "non-conference",
+   "homeMp": "95e2d8be-327a-4989-afd9-216413801cae",
+   "homeScore": 53,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
    "winner": "home"
   },
   "86f68b81-ced8-49fc-a16d-618cd8bee0a1": {
@@ -12265,6 +12325,19 @@
    "state": "applied",
    "winner": "away"
   },
+  "c0607438-aacf-4e4a-aaa8-fc33149bad67": {
+   "awayMp": "002d3d2c-ec0a-48a4-b165-a458ba85163f",
+   "awayScore": 42,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "or26-1560",
+   "homeMp": "7729e9b7-b1a1-41e1-ad18-61319dee0aa5",
+   "homeScore": 56,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "applied",
+   "winner": "home"
+  },
   "c087e9d0-905f-44a5-8a27-4030cbd4710b": {
    "awayMp": "51c43ac7-0378-4385-a2e0-703341036a30",
    "awayScore": 40,
@@ -12559,6 +12632,21 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "c5061438-7915-4e2d-9027-bf035bcdc7b2": {
+   "awayMp": "4d0a5a4a-9f92-4cc2-aef6-3aa64b6488c5",
+   "awayScore": 74,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "gameId": "or26-x265",
+   "gameType": "non-conference",
+   "homeMp": "91885b9a-00ff-430e-a5aa-01e15e7d5964",
+   "homeScore": 41,
+   "neutral": false,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
+   "winner": "away"
   },
   "c50da8b0-e904-43d0-936f-36a91e091d6a": {
    "awayMp": "5e1e5850-f0fb-44b7-bad4-b336c40c48f9",
@@ -13383,6 +13471,18 @@
    "source": "scores-page",
    "state": "applied",
    "winner": "home"
+  },
+  "d0e0b384-ea07-4cb9-8e5e-15284640d5ea": {
+   "awayMp": "9c09156c-a43a-4edc-980f-cf73846b5ac1",
+   "awayScore": 72,
+   "date": "2026-12-31",
+   "forfeit": false,
+   "homeMp": "69417e45-d87e-44f8-9424-f7c1355ba1d3",
+   "homeScore": 54,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "d0f52860-4e06-41dd-8792-5bceec2c0976": {
    "awayMp": "ad61a6e1-a3c7-4b3f-a469-20c7e3862be8",
